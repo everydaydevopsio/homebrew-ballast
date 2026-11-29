@@ -3,7 +3,7 @@ cask "ballast" do
   name "ballast"
   desc "CLI that installs AI agent rules for Cursor, Claude Code, OpenCode, and Codex"
   homepage "https://github.com/everydaydevopsio/ballast"
-  version "5.23.0"
+  version "5.24.0"
 
   livecheck do
     skip "Auto-generated on release."
@@ -14,22 +14,22 @@ cask "ballast" do
   on_macos do
     on_intel do
       url "https://github.com/everydaydevopsio/ballast/releases/download/v#{version}/ballast_#{version}_darwin_amd64.tar.gz"
-      sha256 "87807dd9696fee591c510f92f94c216e648a9d3b7875224852c20f21819ced2e"
+      sha256 "880e848889f2a70f4a92f3859ac948f45a0421bb9805432635babe0cc6791567"
     end
     on_arm do
       url "https://github.com/everydaydevopsio/ballast/releases/download/v#{version}/ballast_#{version}_darwin_arm64.tar.gz"
-      sha256 "995670e74918d162998f183fa162e068f90b1a383911409fdef83df11b290f25"
+      sha256 "cda683acab380d28d080690c5d5ad774270dd8ce9c1864edde27374289b66b26"
     end
   end
 
   on_linux do
     on_intel do
       url "https://github.com/everydaydevopsio/ballast/releases/download/v#{version}/ballast_#{version}_linux_amd64.tar.gz"
-      sha256 "1fd7938c147d67da45336795e9e1422bb20c322539e21e85a9ed374df3f6ef85"
+      sha256 "420d3a5032886f1d6dcd156c78641efca0f176e3da4b061e3a62b7ecab038943"
     end
     on_arm do
       url "https://github.com/everydaydevopsio/ballast/releases/download/v#{version}/ballast_#{version}_linux_arm64.tar.gz"
-      sha256 "591b9f1adf54e86445693dd7651f93449380217469a86070c864b068b4ad7e0d"
+      sha256 "2ad8d28abfe812f1748f87114dcbb82b55edd0a63f647e6dde42b619d7a62e14"
     end
   end
 
