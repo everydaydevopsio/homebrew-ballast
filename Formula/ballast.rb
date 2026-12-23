@@ -5,21 +5,21 @@
 class Ballast < Formula
   desc "CLI that installs AI agent rules for Cursor, Claude Code, OpenCode, and Codex"
   homepage "https://github.com/everydaydevopsio/ballast"
-  version "5.24.0"
+  version "6.0.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/everydaydevopsio/ballast/releases/download/v5.24.0/ballast_5.24.0_darwin_amd64.tar.gz"
-      sha256 "880e848889f2a70f4a92f3859ac948f45a0421bb9805432635babe0cc6791567"
+      url "https://github.com/everydaydevopsio/ballast/releases/download/v6.0.0/ballast_6.0.0_darwin_amd64.tar.gz"
+      sha256 "0ce1fbcf58afb05a9acded4babb06ceee3d9b5b73b3f8ebf97a676b61f4a3c1a"
 
       define_method(:install) do
         bin.install "ballast"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/everydaydevopsio/ballast/releases/download/v5.24.0/ballast_5.24.0_darwin_arm64.tar.gz"
-      sha256 "cda683acab380d28d080690c5d5ad774270dd8ce9c1864edde27374289b66b26"
+      url "https://github.com/everydaydevopsio/ballast/releases/download/v6.0.0/ballast_6.0.0_darwin_arm64.tar.gz"
+      sha256 "4483820308d97b00c9c6e30efe9cd08beef6eab047b1bca940eea4434e5eb4c8"
 
       define_method(:install) do
         bin.install "ballast"
@@ -29,15 +29,15 @@ class Ballast < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/everydaydevopsio/ballast/releases/download/v5.24.0/ballast_5.24.0_linux_amd64.tar.gz"
-      sha256 "420d3a5032886f1d6dcd156c78641efca0f176e3da4b061e3a62b7ecab038943"
+      url "https://github.com/everydaydevopsio/ballast/releases/download/v6.0.0/ballast_6.0.0_linux_amd64.tar.gz"
+      sha256 "7934caa6c215a274bd46cdaeb3b5a5298cef6fac1c4fa4409f31139ba4fe7e39"
       define_method(:install) do
         bin.install "ballast"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/everydaydevopsio/ballast/releases/download/v5.24.0/ballast_5.24.0_linux_arm64.tar.gz"
-      sha256 "2ad8d28abfe812f1748f87114dcbb82b55edd0a63f647e6dde42b619d7a62e14"
+      url "https://github.com/everydaydevopsio/ballast/releases/download/v6.0.0/ballast_6.0.0_linux_arm64.tar.gz"
+      sha256 "81ac4d6a46b8bf58139cb57ca80617f0ca125e3b84895a8fff9e046552a68363"
       define_method(:install) do
         bin.install "ballast"
       end
